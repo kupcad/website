@@ -1,7 +1,9 @@
 ---
 // The site's header: its name, the theme and its links (site.ts), each a cell of the frame, the
-// playground and the IDE last on the accent. Narrow, the links take a row under the name and the
-// theme, and the playground and the IDE one of their own.
+// playground and the IDE last on the accent. Narrow, the links wrap under the name and the theme,
+// each row filled by the cells on it (growing from their basis), so no row is left with a hole
+// however many links there are: the links and Download share one, the playground and the IDE
+// the next.
 import { LINKS, NAV } from "../site";
 import Link from "./Link.astro";
 import Logo from "./Logo.astro";
@@ -9,10 +11,10 @@ import ThemeSelect from "./ThemeSelect.astro";
 
 const here = Astro.url.pathname;
 const cell =
-  "eyebrow flex items-center justify-center px-3 py-4 transition-colors md:px-6";
-const accent =
-  "col-span-3 gap-2 bg-accent text-accent-fg hover:bg-accent-hover";
-const ink = "col-span-3 gap-2 bg-ink text-card hover:bg-ink/85";
+  "eyebrow flex grow items-center justify-center px-3 py-4 transition-colors md:basis-auto md:px-6";
+const plain = "basis-24 bg-paper hover:bg-card";
+const accent = "basis-40 gap-2 bg-accent text-accent-fg hover:bg-accent-hover";
+const ink = "basis-24 gap-2 bg-ink text-card hover:bg-ink/85";
 ---
 
 <header class="frame sticky top-0 z-10 grid shrink-0 grid-cols-[1fr_auto] p-1 md:flex">
@@ -24,11 +26,11 @@ const ink = "col-span-3 gap-2 bg-ink text-card hover:bg-ink/85";
     <Logo />
   </a>
   <ThemeSelect class="bg-paper px-5 hover:bg-card" />
-  <nav aria-label="Site" class="frame col-span-2 grid grid-cols-6 md:flex">
+  <nav aria-label="Site" class="frame col-span-2 flex flex-wrap md:flex-nowrap">
     {NAV.map(({ label, href }) => (
       <Link
         href={href}
-        class:list={[cell, "col-span-2 bg-paper hover:bg-card"]}
+        class:list={[cell, plain]}
       >
         {label}
       </Link>
