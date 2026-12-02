@@ -1,5 +1,6 @@
 // The scripts the playground offers: copies of the kupcad repository's examples/, and a plate.
 
+import buildingBrick from './building_brick.kup?raw';
 import cableClip from './cable_clip.kup?raw';
 import coffeeMug from './coffee_mug.kup?raw';
 import cup from './cup.kup?raw';
@@ -58,4 +59,5 @@ export const EXAMPLES: Example[] = [
   { id: 'honeycomb_wall', title: 'Honeycomb wall', source: honeycombWall },
   { id: 'hinge', title: 'Hinge', source: hinge },
   { id: 'spiral_staircase', title: 'Spiral staircase', source: spiralStaircase },
+  { id: 'building_brick', title: 'Building brick', source: buildingBrick },
 ].toSorted((a, b) => a.title.localeCompare(b.title));
