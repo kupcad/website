@@ -19,6 +19,7 @@ import screwTopJar from './screw_top_jar.kup?raw';
 import spiralStaircase from './spiral_staircase.kup?raw';
 import standoff from './standoff.kup?raw';
 import text from './text.kup?raw';
+import tinyQuadFrame from './tiny_quad_frame.kup?raw';
 import twistedVase from './twisted_vase.kup?raw';
 
 export interface Example {
@@ -59,5 +60,6 @@ export const EXAMPLES: Example[] = [
   { id: 'honeycomb_wall', title: 'Honeycomb wall', source: honeycombWall },
   { id: 'hinge', title: 'Hinge', source: hinge },
   { id: 'spiral_staircase', title: 'Spiral staircase', source: spiralStaircase },
+  { id: 'tiny_quad_frame', title: 'Tiny quadcopter frame', source: tinyQuadFrame },
   { id: 'building_brick', title: 'Building brick', source: buildingBrick },
 ].toSorted((a, b) => a.title.localeCompare(b.title));
