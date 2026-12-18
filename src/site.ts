@@ -25,6 +25,8 @@ export const LINKS = {
   desktop: 'https://github.com/kupcad/kupcad/releases/latest',
   npm: 'https://www.npmjs.com/package/@kupcad/playground',
   license: 'https://github.com/kupcad/kupcad/blob/main/LICENSE-FAQ.md',
+  /** Commercial licences and support */
+  commercial: 'https://kupcad.com/',
 };
 
 /** The header's and the footer's links, the playground's and the IDE's apart: they are the call to action. */
