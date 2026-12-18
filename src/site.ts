@@ -10,7 +10,7 @@ export const SITE = {
 
 export const LINKS = {
   playground: '/playground/',
-  /** The IDE: a project of scripts in the browser, kept there, offline, installable (the dev-pwa repository) */
+  /** The IDE: a project of scripts in the browser, kept there, offline, installable (the kupcad.dev repository) */
   ide: 'https://kupcad.dev/',
   docs: 'https://docs.kupcad.org/',
   reference: 'https://docs.kupcad.org/reference/',
